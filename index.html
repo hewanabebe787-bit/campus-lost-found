@@ -4,20 +4,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
      <link rel="icon" href="images/favicon.png" type="image/png">
+     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
     <title>Campus Lost and Found</title>
 </head>
 <body>
     <header>
     <h1>Campus Lost and Found</h1>
     <p>A little bit of help can bring a lost item home.</p>
-     
+     </header>
     <nav>
-        <a href="index.html">Home</a>&nbsp;&nbsp;
-        <a href="lost-items.html"> Lost Items</a>&nbsp;&nbsp;
-        <a href="found-items.html">Found Items</a>&nbsp;&nbsp;
-        <a href="report.html">Report an Item</a>&nbsp;&nbsp;
+        <a href="index.html">Home</a>
+        <a href="lost-items.html"> Lost Items</a>
+        <a href="found-items.html">Found Items</a>
+        <a href="report.html">Report an Item</a>
     </nav>
-    </header>
+    
     <main>
     <h2>Welcome to Campus Lost and Found!</h2>
     <p>lost something on campus? found something that belongs to someone else? this website helps students share information and reconnect people with their belongings.</p>
@@ -28,7 +30,7 @@
         <li>Use the contact information in a listing to arrange a safe handover.</li>
     </ol>
     <h2>Browse Item Categories</h2>
-    <ul>
+    <ul class="cards">
         <li>Electronics and Accessories</li>
         <li>bags and backpacks</li>
         <li>Books and notebooks</li>
@@ -37,6 +39,7 @@
    
 <section>
     <h2>Recently Reported Items</h2>
+    <div class="table-wrap">
 
     <table border="1" cellpadding="8">
     <caption>Example campus listings</caption>
@@ -79,6 +82,7 @@
             </tr>
           </tbody>
     </table>
+    </div>
 </section>
 <h2>Be part of the solution!</h2>
  <p>If you find an item, please report it instead of keeping it. If you lost something, provide a clear description so others can identify it.</p>

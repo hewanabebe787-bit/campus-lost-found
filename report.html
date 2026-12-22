@@ -5,18 +5,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Report a Lost or Found Item - Campus Lost and Found</title>
      <link rel="icon" href="images/favicon.png" type="image/png">
+     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
     <h2>Campus Lost and Found</h2>
     <p>A little bit of help can bring a lost item home.</p>
-    <nav>
-        <a href="index.html">Home</a>&nbsp;&nbsp;
-        <a href="lost-items.html"> Lost Items</a>&nbsp;&nbsp;
-        <a href="found-items.html">Found Items</a>&nbsp;&nbsp;
-        <a href="report.html">Report an Item</a>&nbsp;&nbsp;
-    </nav>
     </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="lost-items.html"> Lost Items</a>
+       <a href="found-items.html">Found Items</a>
+        <a href="report.html">Report an Item</a>
+    </nav>
+    
     <main>
     <h1>Report a lost or found item</h1>
     <h2>Share the  Details </h2>
@@ -60,7 +63,7 @@
         <p>
             
            <label for="category">Item category (required):</label><br>
-            <select name="category" name="category">
+            <select name="category" id="category" required>
                 <option value="">Choose a category</option>
                 <option value="Electronics">Electronics</option>
                 <option value="Clothing">Clothing</option>
