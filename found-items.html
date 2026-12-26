@@ -8,60 +8,70 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="lost-page">
     <nav>
-        <a href="index.html">Home</a>
-        <a href="lost-items.html"> Lost Items</a>
+        <span class="brand">Campus Lost &amp; Found</span>
+         <a href="index.html">Home</a>
+          <a href="lost-items.html"> Lost Items</a>
         <a href="found-items.html">Found Items</a>
-        <a href="report.html">Report an Item</a>
+        <a class="post" href="report.html">+ Post Item</a>
     </nav>
    
-    <header>
-    <h2>Campus Lost and Found</h2>
-    <p>A little bit of help can bring a lost item home.</p>
-     </header>
-    
-    <main>
-    <h1>Found Items</h1>
-    <h2>Items reported found</h2>
-        <p>These example listings show belongings that have been found around campus. To protect the owner, be ready to describe a detail that is not shown in the listing.</p>
-        <h2>Current Found Items listings</h2>
-        <div class="table-wrap">
-        <table border="1" cellpadding="8">
-            <caption>Sample Found Items reports</caption>
-        <thead>
-            <tr>
-                <th>Photo</th>
-                <th>Item</th>
-                <th>Description</th>
-                <th>Found at</th>
-                <th>Date</th>
-            </tr>
-        </thead>
-
-        <tbody>
-            <tr>
-                <td><img src="images/key-ring.jpg" alt="Key ring" width="100"></td>
-                <td>Key ring</td>
-                <td>Small, silver key ring with a blue charm</td>
-                <td>Student center</td>
-                <td>15 November 2026</td>
-            </tr>
-            
-
-            <tr>
-                <td><img src="images/water-bottle.jpg" alt="Water bottle" width="100"></td>
-                <td>Water bottle</td>
-                <td>Small, blue water bottle with a silver cap</td>
-                <td>Cafeteria</td>
-                <td>13 November 2026</td>
-            </tr>
-        </tbody>
-    </table>
+   <div class="search-bar">
+        <input type="search" placeholder="Try: key ring near the student center" aria-label="Search">
+        <button type="button">Search</button>
     </div>
-        <h2>Did you find an item?</h2>
-    <p>Please report it so its owner has a chance to get it back.</p>
-    <a href="report.html">Report a found item</a>
+
+    <div class="filters">
+        <select aria-label="Item type">
+            <option>All Items</option>
+        </select>
+        <select aria-label="Category">
+            <option>All Categories</option>
+        </select>
+    </div>
+
+    <main>
+        <h1>Found Items</h1>
+        <div class="items">
+            <article class="item">
+                <img src="images/key-ring.jpg" alt="Key ring">
+                <div class="item-text">
+                    <span class="badge found">FOUND</span>
+                    <span class="category">Accessories</span>
+                    <h3>Key ring</h3>
+                    <p>Small, silver key ring with a blue charm</p>
+                    <p>📍 Student center</p>
+                    <p>📅 15 November 2026</p>
+                    <a class="details" href="mailto:lostandfound@campus.edu">View Details →</a>
+                </div>
+            </article>
+            <article class="item">
+                <img src="images/water-bottle.jpg" alt="Water bottle">
+                <div class="item-text">
+                    <span class="badge found">FOUND</span>
+                    <span class="category">Accessories</span>
+                    <h3>Water bottle</h3>
+                    <p>Small, blue water bottle with a silver cap</p>
+                    <p>📍 Cafeteria</p>
+                    <p>📅 13 November 2026</p>
+                    <a class="details" href="mailto:lostandfound@campus.edu">View Details →</a>
+                </div>
+            </article>
+
+             <article class="item">
+                <img src="images/green-notebook.jpg" alt="Green notebook">
+                <div class="item-text">
+                    <span class="badge found">FOUND</span>
+                    <span class="category">Books</span>
+                    <h3>Green notebook</h3>
+                    <p>Small, green notebook with a yellow highlighter</p>
+                    <p>📍 Cafeteria</p>
+                    <p>📅 13 November 2026</p>
+                    <a class="details" href="mailto:lostandfound@campus.edu">View Details →</a>
+                </div>
+            </article>
+        </div>
     </main>
     <footer>
     <hr>
